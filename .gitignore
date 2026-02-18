@@ -1,0 +1,7 @@
+# ไฟล์นี้เก็บ secrets - ห้าม commit ขึ้น Git!
+
+main/mimi_secrets.h
+*.key
+*.token
+.env
+config/local*
